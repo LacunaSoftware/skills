@@ -1,0 +1,16 @@
+name: skills
+id: ari:cloud:compass:a2e680e8-84b4-492b-b81a-63ccf54df4ee:component/08293dd5-9ad1-4ed5-b339-095a7626ef2b/41fd4136-5945-4fae-adbc-ddbea39a887b
+description: Skills for Real Engineers. Straight from my .claude directory.
+configVersion: 1
+typeId: SERVICE
+fields:
+  tier: 4
+links:
+  - name: null
+    type: REPOSITORY
+    url: https://github.com/LacunaSoftware/skills
+relationships:
+  DEPENDS_ON: []
+labels:
+  - source:github
+customFields: null
